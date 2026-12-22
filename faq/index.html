@@ -98,31 +98,54 @@
   </head>
   <body class="bg-holo-black text-white antialiased">
     <div id="root">
-      <main>
-        <nav aria-label="브레드크럼"><a href="/">강남 달토 홈</a> &gt; 자주 묻는 질문 (FAQ)</nav>
-        <h1>강남 달토 자주 묻는 질문 14선 &amp; 바가지 피하는 체크리스트</h1>
-        <h2>강남 하이퍼블릭 처음 가실 때 꼭 체크할 4가지</h2>
-        <ol>
-          <li>입실 전 기본 주대(16만)·R/T(5만)·T/C(12만) 포함 총액 기준을 먼저 확인하세요.</li>
-          <li>문의부터 입실·초이스·마무리 정산까지 담당 일관 케어 여부를 체크하세요.</li>
-          <li>기본 1시간 후 시간 연장은 100% 고객 선택이어야 합니다.</li>
-          <li>일 평균 150~200명 출근 규모가 유지되는 시간대(18:00~01:00)를 활용하세요.</li>
-        </ol>
-        <h2>자주 묻는 질문 (FAQ 14선)</h2>
-        <dl>
-          <dt>Q1. 달토는 무슨 뜻인가요? 왜 달리는토끼·런닝레빗·러닝래빗으로 불리나요?</dt>
-          <dd>달토는 달리는 토끼의 줄임말이며 영문 상호 THE RUNNING RABBIT에서 런닝레빗·러닝래빗·달토가라오케로 불립니다. 모두 봉은사로 150(역삼동 604-11) 삼정호텔 동일 매장입니다.</dd>
-          <dt>Q2. 영업시간과 휴무일은 어떻게 되나요?</dt>
-          <dd>365일 연중무휴 18:00~익일 15:00 영업(1부 18:00~01:00, 2부 01:00~15:00)하며 24시간 실시간 상담 가능합니다.</dd>
-          <dt>Q3. 혼자(1인) 방문 총 비용은 얼마인가요?</dt>
-          <dd>1인 1시간 기본 이용 시 기본 주대 16만원 + R/T 5만원 + T/C 12만원 = 총 330,000원 정찰제입니다.</dd>
-          <dt>Q4. 연말 모임이나 6~15인 단체 회식도 대형 룸 예약이 가능한가요?</dt>
-          <dd>네, 7~15인 이상 대형 VIP 룸을 다수 보유하고 있으며 피크타임 사전 예약 시 우선 배정해 드립니다.</dd>
-          <dt>Q5. 법인카드 결제 및 영수증 처리, 발렛·픽업이 가능한가요?</dt>
-          <dd>네, 현금·개인카드·법인카드·계좌이체 및 영수증 처리가 가능하며 삼정호텔 발렛파킹 및 강남권 픽업 서비스를 지원합니다.</dd>
-        </dl>
-        <p><a href="tel:01023033778">예약 문의 010-2303-3778</a> · <a href="/price">가격 계산기</a> · <a href="/group">단체·연말 모임</a> · <a href="/reviews">실제 방문 후기</a></p>
-      </main>
+      <div class="bg-holo-black min-h-screen text-white font-pretendard">
+        <header>
+          <nav aria-label="주요 메뉴" class="fixed top-0 w-full z-50 border-b bg-holo-black/90 backdrop-blur-md border-white/10 py-3">
+            <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+              <a href="/" class="text-2xl font-bold tracking-tighter text-white">DALTO<span class="text-neon-cyan">.5</span></a>
+              <div class="hidden md:flex items-center gap-6 lg:gap-7">
+                <a href="/" class="text-sm font-medium text-gray-300">홈</a>
+                <a href="/price" class="text-sm font-medium text-gray-300">가격·주대</a>
+                <a href="/system" class="text-sm font-medium text-gray-300">시스템·룸</a>
+                <a href="/solo" class="text-sm font-medium text-gray-300">1인 방문</a>
+                <a href="/group" class="text-sm font-medium text-gray-300">단체·접대</a>
+                <a href="/reviews" class="text-sm font-medium text-gray-300">방문후기</a>
+                <a href="/location" class="text-sm font-medium text-gray-300">위치·영업시간</a>
+                <a href="/faq" class="text-sm font-bold text-neon-cyan">FAQ</a>
+                <a href="tel:01023033778" class="px-5 py-2 rounded-full border border-neon-cyan/50 text-neon-cyan font-bold">010.2303.3778</a>
+              </div>
+            </div>
+          </nav>
+        </header>
+        <main class="bg-brand-black min-h-screen">
+          <section class="pt-32 pb-16 bg-gradient-to-b from-brand-dark via-brand-black to-brand-black border-b border-white/10">
+            <div class="container mx-auto px-6 max-w-5xl">
+              <nav aria-label="브레드크럼" class="flex items-center gap-2 text-xs md:text-sm text-gray-400 mb-6">
+                <a href="/">강남 달토 홈</a> <span>&gt;</span> <span class="text-white font-medium">자주 묻는 질문 (FAQ)</span>
+              </nav>
+              <p class="text-accent-cyan font-bold tracking-[0.2em] text-xs md:text-sm uppercase mb-4">FAQ 14 &amp; ANTI-OVERCHARGE CHECKLIST</p>
+              <h1 class="text-3xl md:text-5xl font-black text-white leading-tight mb-5">강남 달토 자주 묻는 질문 14선 &amp; 바가지 피하는 체크리스트</h1>
+              <p class="text-gray-300 text-base md:text-xl leading-relaxed max-w-3xl">
+                강남 달토(달리는토끼·런닝레빗·러닝래빗·달토가라오케) 이름 유래부터 주대, 영업시간, 1인 방문, 연말 단체 예약, 법인카드, 주차·픽업까지 가장 많이 나오는 질문 14가지를 정리했습니다.
+              </p>
+            </div>
+          </section>
+          <div class="container mx-auto px-6 max-w-4xl py-16 space-y-6 text-gray-300">
+            <div class="bg-white/[0.04] border border-white/10 rounded-2xl p-6">
+              <h2 class="text-lg font-bold text-white mb-2">Q1. 달토는 무슨 뜻인가요? 왜 달리는토끼·런닝레빗·러닝래빗으로 불리나요?</h2>
+              <p class="text-sm leading-relaxed">달토는 달리는 토끼의 줄임말이며 영문 상호 THE RUNNING RABBIT에서 런닝레빗·러닝래빗·달토가라오케로 불립니다. 모두 봉은사로 150(역삼동 604-11) 삼정호텔 동일 매장입니다.</p>
+            </div>
+            <div class="bg-white/[0.04] border border-white/10 rounded-2xl p-6">
+              <h2 class="text-lg font-bold text-white mb-2">Q2. 영업시간과 1인 총 비용은 어떻게 되나요?</h2>
+              <p class="text-sm leading-relaxed">365일 연중무휴 18:00~익일 15:00 운영하며, 1인 1시간 기본 이용 시 기본 주대 16만원 + R/T 5만원 + T/C 12만원 = 총 330,000원 정찰제입니다.</p>
+            </div>
+            <div class="bg-white/[0.04] border border-white/10 rounded-2xl p-6">
+              <h2 class="text-lg font-bold text-white mb-2">Q3. 연말 단체 대형 룸 예약 및 법인카드 결제도 가능한가요?</h2>
+              <p class="text-sm leading-relaxed">네, 7~15인 이상 대형 VIP 룸 사전 예약과 현금·개인카드·법인카드·계좌이체 및 영수증 처리를 정찰 기준으로 지원합니다.</p>
+            </div>
+          </div>
+        </main>
+      </div>
     </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

@@ -80,24 +80,55 @@
   </head>
   <body class="bg-holo-black text-white antialiased">
     <div id="root">
-      <main>
-        <nav aria-label="브레드크럼"><a href="/">강남 달토 홈</a> &gt; 위치 · 오시는 길</nav>
-        <h1>강남 달토 위치·삼정호텔 오시는 길·영업시간 안내</h1>
-        <p>도로명 주소: 서울 강남구 봉은사로 150 삼정호텔 / 지번 주소: 서울 강남구 역삼동 604-11 삼정호텔</p>
-        <h2>영업시간 (365일 연중무휴)</h2>
-        <ul>
-          <li>1부 정규 영업: 오후 18:00 ~ 익일 01:00</li>
-          <li>2부 심야 · 낮술: 새벽 01:00 ~ 오후 15:00</li>
-          <li>예약 및 출근 현황 상담: 24시간 실시간 응대 (010-2303-3778)</li>
-        </ul>
-        <h2>지하철 · 발렛 · 픽업 안내</h2>
-        <ul>
-          <li>9호선 언주역 8번 출구 도보 3분 (약 200m 직진)</li>
-          <li>9호선·신분당선 신논현역 4번 출구 도보 7분</li>
-          <li>2호선 강남역·역삼역 차량 5분 · 삼정호텔 정문 발렛파킹 및 강남권 픽업 지원</li>
-        </ul>
-        <p><a href="tel:01023033778">예약 문의 010-2303-3778</a> · <a href="/price">가격 계산기</a> · <a href="/group">단체·연말 모임</a> · <a href="/faq">FAQ 14선</a></p>
-      </main>
+      <div class="bg-holo-black min-h-screen text-white font-pretendard">
+        <header>
+          <nav aria-label="주요 메뉴" class="fixed top-0 w-full z-50 border-b bg-holo-black/90 backdrop-blur-md border-white/10 py-3">
+            <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+              <a href="/" class="text-2xl font-bold tracking-tighter text-white">DALTO<span class="text-neon-cyan">.5</span></a>
+              <div class="hidden md:flex items-center gap-6 lg:gap-7">
+                <a href="/" class="text-sm font-medium text-gray-300">홈</a>
+                <a href="/price" class="text-sm font-medium text-gray-300">가격·주대</a>
+                <a href="/system" class="text-sm font-medium text-gray-300">시스템·룸</a>
+                <a href="/solo" class="text-sm font-medium text-gray-300">1인 방문</a>
+                <a href="/group" class="text-sm font-medium text-gray-300">단체·접대</a>
+                <a href="/reviews" class="text-sm font-medium text-gray-300">방문후기</a>
+                <a href="/location" class="text-sm font-bold text-neon-cyan">위치·영업시간</a>
+                <a href="/faq" class="text-sm font-medium text-gray-300">FAQ</a>
+                <a href="tel:01023033778" class="px-5 py-2 rounded-full border border-neon-cyan/50 text-neon-cyan font-bold">010.2303.3778</a>
+              </div>
+            </div>
+          </nav>
+        </header>
+        <main class="bg-brand-black min-h-screen">
+          <section class="pt-32 pb-16 bg-gradient-to-b from-brand-dark via-brand-black to-brand-black border-b border-white/10">
+            <div class="container mx-auto px-6 max-w-5xl">
+              <nav aria-label="브레드크럼" class="flex items-center gap-2 text-xs md:text-sm text-gray-400 mb-6">
+                <a href="/">강남 달토 홈</a> <span>&gt;</span> <span class="text-white font-medium">위치 · 오시는 길</span>
+              </nav>
+              <p class="text-accent-cyan font-bold tracking-[0.2em] text-xs md:text-sm uppercase mb-4">LOCATION · OPERATING HOURS · VALET &amp; PICKUP</p>
+              <h1 class="text-3xl md:text-5xl font-black text-white leading-tight mb-5">강남 달토 위치·삼정호텔 오시는 길·영업시간 안내</h1>
+              <p class="text-gray-300 text-base md:text-xl leading-relaxed max-w-3xl">
+                서울 강남구 봉은사로 150 (지번: 역삼동 604-11) 삼정호텔에 위치해 있으며 9호선 언주역에서 도보 3분 거리입니다. 365일 연중무휴 영업시간과 발렛·강남권 픽업 안내를 확인하세요.
+              </p>
+            </div>
+          </section>
+          <div class="container mx-auto px-6 max-w-5xl py-16 grid grid-cols-1 md:grid-cols-2 gap-6 text-gray-300">
+            <section class="bg-white/[0.04] border border-white/10 rounded-3xl p-8">
+              <h2 class="text-lg font-bold text-accent-cyan mb-3">정확한 주소 (도로명 · 지번)</h2>
+              <p class="text-xl font-bold text-white mb-2">서울 강남구 봉은사로 150 (역삼동 604-11) 삼정호텔</p>
+              <p class="text-sm text-gray-400">9호선 언주역 8번 출구 도보 3분 · 신논현역 4번 출구 도보 7분 · 삼정호텔 정문 발렛파킹 및 강남권 픽업 지원</p>
+            </section>
+            <section class="bg-white/[0.04] border border-white/10 rounded-3xl p-8">
+              <h2 class="text-lg font-bold text-accent-gold mb-3">영업시간 (365일 연중무휴)</h2>
+              <ul class="space-y-2 text-sm">
+                <li>1부 정규 영업: 오후 18:00 ~ 익일 01:00</li>
+                <li>2부 심야 · 낮술: 새벽 01:00 ~ 오후 15:00</li>
+                <li>예약 · 출근 문의: 24시간 실시간 응대 (010-2303-3778)</li>
+              </ul>
+            </section>
+          </div>
+        </main>
+      </div>
     </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
