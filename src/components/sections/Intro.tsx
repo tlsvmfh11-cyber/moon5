@@ -53,7 +53,9 @@ export default function Intro() {
             <div className="relative aspect-[4/5] overflow-hidden group">
               <img
                 src="/images/dalto2.jpg"
-                alt="강남 달토 인테리어"
+                alt="강남 달토(달리는토끼·런닝레빗) 하이퍼블릭 인테리어 및 초이스 공간"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 border border-white/10" />
@@ -74,7 +76,9 @@ export default function Intro() {
             <div className="relative aspect-video overflow-hidden">
                <img
                 src="/images/dalto3.jpg"
-                alt="강남 달토 룸 분위기"
+                alt="강남 달토 역삼동 삼정호텔 프라이빗 룸 분위기"
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover opacity-80"
               />
               <div className="absolute inset-0 bg-gradient-to-r from-brand-black/80 to-transparent" />

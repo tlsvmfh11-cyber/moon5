@@ -1,34 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
   <url>
     <loc>https://daltocompany.com/</loc>
-    <lastmod>2025-01-12</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://daltocompany.com/#intro</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://daltocompany.com/#system</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://daltocompany.com/#pricing</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://daltocompany.com/#reviews</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://daltocompany.com/#contact</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://daltocompany.com/images/dalto1.jpg</image:loc>
+      <image:title>강남 달토 하이퍼블릭 메인 라운지</image:title>
+      <image:caption>서울 강남구 역삼동 삼정호텔 강남 달토(달리는토끼·런닝레빗) 하이퍼블릭 프리미엄 공간</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://daltocompany.com/images/dalto2.jpg</image:loc>
+      <image:title>강남 달토 하이퍼블릭 소개 및 초이스 구조</image:title>
+      <image:caption>하루 평균 150~200명 출근율의 강남 달토 하이퍼블릭 시스템 안내</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://daltocompany.com/images/dalto3.jpg</image:loc>
+      <image:title>강남 달토 프라이빗 룸 분위기</image:title>
+      <image:caption>1인 방문부터 단체 비즈니스 모임까지 가능한 강남 달토 대형 룸 시설</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://daltocompany.com/images/dalto4.jpg</image:loc>
+      <image:title>강남 달토 정찰제 주대 및 가격 안내</image:title>
+      <image:caption>기본 주대 160,000원, R/T 50,000원, T/C 120,000원 투명 정찰제 요금표</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://daltocompany.com/images/dalto5.jpg</image:loc>
+      <image:title>강남 달토 실제 방문 후기 및 예약 안내</image:title>
+      <image:caption>연중무휴 18:00~15:00 영업시간 및 강남권 픽업·발렛 서비스 안내</image:caption>
+    </image:image>
   </url>
 </urlset>
