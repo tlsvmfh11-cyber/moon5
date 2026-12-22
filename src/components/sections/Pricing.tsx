@@ -1,40 +1,7 @@
 import { motion } from 'framer-motion';
-import { Check, Clock, ShieldCheck, CreditCard } from 'lucide-react';
-
-const personEstimates = [
-  {
-    people: '1인 방문 (혼자)',
-    liquor: '160,000원',
-    rt: '50,000원',
-    tc: '120,000원 (1명)',
-    total: '330,000원',
-    perPerson: '330,000원',
-  },
-  {
-    people: '2인 방문',
-    liquor: '160,000원',
-    rt: '50,000원',
-    tc: '240,000원 (2명)',
-    total: '450,000원',
-    perPerson: '225,000원',
-  },
-  {
-    people: '3인 방문',
-    liquor: '160,000원',
-    rt: '50,000원',
-    tc: '360,000원 (3명)',
-    total: '570,000원',
-    perPerson: '190,000원',
-  },
-  {
-    people: '4인 방문',
-    liquor: '160,000원',
-    rt: '50,000원',
-    tc: '480,000원 (4명)',
-    total: '690,000원',
-    perPerson: '172,500원',
-  },
-];
+import { Check, Clock, ShieldCheck, CreditCard, ArrowRight } from 'lucide-react';
+import { PERSON_ESTIMATES } from '../../data/seoContent';
+import { Link } from '../../lib/router';
 
 export default function Pricing() {
   return (
@@ -42,7 +9,7 @@ export default function Pricing() {
       {/* Background with Blur */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/images/dalto4.jpg"
+          src="/images/dalto4.webp"
           alt="강남 달토 정찰제 주대 및 가격 안내 배경"
           loading="lazy"
           decoding="async"
@@ -120,7 +87,6 @@ export default function Pricing() {
             transition={{ duration: 0.6 }}
           >
             <div className="bg-white/5 backdrop-blur-xl border border-white/10 p-8 md:p-12 rounded-3xl relative overflow-hidden">
-              {/* Shine Effect */}
               <div className="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 bg-accent-gold/20 blur-[100px] rounded-full pointer-events-none" />
 
               <div className="flex items-center justify-between mb-2">
@@ -182,19 +148,20 @@ export default function Pricing() {
                 </span>
               </div>
 
-              <div className="mt-8 text-center">
-                <a
-                  href="#contact"
-                  className="inline-block w-full py-4 bg-accent-gold hover:bg-yellow-400 text-black font-bold text-lg rounded-xl transition-colors"
+              <div className="mt-8 space-y-3 text-center">
+                <Link
+                  to="/price"
+                  className="inline-flex items-center justify-center gap-2 w-full py-4 bg-accent-gold hover:bg-yellow-400 text-black font-bold text-lg rounded-xl transition-colors"
                 >
-                  오늘의 실시간 견적 · 룸 확인하기
-                </a>
+                  <span>인원·시간별 견적 계산기 &amp; 양주 메뉴 보기</span>
+                  <ArrowRight className="w-5 h-5" />
+                </Link>
               </div>
             </div>
           </motion.div>
         </div>
 
-        {/* 인원별 예상 총액 시뮬레이션 표 (검색 의도 & 리치 스니펫 대응) */}
+        {/* 인원별 예상 총액 시뮬레이션 표 */}
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -202,13 +169,19 @@ export default function Pricing() {
           transition={{ duration: 0.6 }}
           className="bg-black/60 backdrop-blur-md border border-white/10 rounded-3xl p-6 md:p-10"
         >
-          <div className="mb-6">
-            <h3 className="text-xl md:text-2xl font-bold text-white mb-2">
-              강남 달토 인원별 예상 총액표 (기본 1시간 · 양주 1병 기준)
-            </h3>
-            <p className="text-gray-400 text-sm">
-              1인 혼자 방문부터 4인 비즈니스 접대·모임까지 실제 결제 기준 예상 금액을 한눈에 확인하실 수 있습니다.
-            </p>
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+            <div>
+              <h3 className="text-xl md:text-2xl font-bold text-white mb-2">
+                강남 달토 인원별 예상 총액표 (기본 1시간 · 양주 1병 기준)
+              </h3>
+              <p className="text-gray-400 text-sm">
+                1인 혼자 방문부터 4인 비즈니스 접대·모임까지 실제 결제 기준 예상 금액을 한눈에 확인하실 수 있습니다.
+              </p>
+            </div>
+            <Link to="/solo" className="text-sm text-accent-cyan hover:underline inline-flex items-center gap-1 flex-shrink-0">
+              <span>1인 혼자 방문 상세 가이드</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
 
           <div className="overflow-x-auto">
@@ -224,7 +197,7 @@ export default function Pricing() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-white/10 text-sm md:text-base">
-                {personEstimates.map((row) => (
+                {PERSON_ESTIMATES.map((row) => (
                   <tr key={row.people} className="hover:bg-white/5 transition-colors">
                     <td className="py-4 px-4 font-bold text-white">{row.people}</td>
                     <td className="py-4 px-4 text-gray-300">{row.liquor}</td>

@@ -1,12 +1,11 @@
-User-agent: *
-Allow: /
-
+# Google Search & Image
 User-agent: Googlebot
 Allow: /
 
 User-agent: Googlebot-Image
-Allow: /images/
+Allow: /
 
+# Naver / Daum / Bing / Apple
 User-agent: Yeti
 Allow: /
 
@@ -16,5 +15,20 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+User-agent: Applebot
+Allow: /
+
+# AI Search Discovery (ChatGPT Search / Perplexity)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: *
+Allow: /
+
 Sitemap: https://daltocompany.com/sitemap.xml
-Host: https://daltocompany.com

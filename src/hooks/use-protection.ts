@@ -1,41 +1,35 @@
 import { useEffect } from 'react';
 
+/**
+ * Lightweight protection that allows users to select and copy
+ * contact numbers and hotel addresses for map/navigation apps (better mobile UX & SEO signals),
+ * while still preventing accidental image dragging and source-code inspection shortcuts.
+ */
 export function useProtection() {
   useEffect(() => {
-    const handleContextMenu = (e: MouseEvent) => {
-      e.preventDefault();
-    };
-
     const handleKeyDown = (e: KeyboardEvent) => {
-      // Prevent F12, Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+U
       if (
         e.key === 'F12' ||
         (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'J')) ||
-        (e.ctrlKey && e.key === 'U') ||
-        (e.metaKey && e.altKey && (e.key === 'i' || e.key === 'j')) // Mac
+        (e.ctrlKey && (e.key === 'U' || e.key === 'u')) ||
+        (e.metaKey && e.altKey && (e.key === 'i' || e.key === 'j'))
       ) {
         e.preventDefault();
       }
     };
 
-    const handleCopy = (e: ClipboardEvent) => {
-      e.preventDefault();
+    const handleDragStart = (e: DragEvent) => {
+      if ((e.target as HTMLElement)?.tagName === 'IMG') {
+        e.preventDefault();
+      }
     };
 
-    const handleSelectStart = (e: Event) => {
-      e.preventDefault();
-    };
-
-    document.addEventListener('contextmenu', handleContextMenu);
     document.addEventListener('keydown', handleKeyDown);
-    document.addEventListener('copy', handleCopy);
-    document.addEventListener('selectstart', handleSelectStart);
+    document.addEventListener('dragstart', handleDragStart);
 
     return () => {
-      document.removeEventListener('contextmenu', handleContextMenu);
       document.removeEventListener('keydown', handleKeyDown);
-      document.removeEventListener('copy', handleCopy);
-      document.removeEventListener('selectstart', handleSelectStart);
+      document.removeEventListener('dragstart', handleDragStart);
     };
   }, []);
 }

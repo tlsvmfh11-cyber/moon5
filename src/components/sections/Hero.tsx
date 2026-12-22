@@ -1,21 +1,19 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { Clock, MapPin, ShieldCheck } from 'lucide-react';
+import { Clock, MapPin, ShieldCheck, ArrowRight } from 'lucide-react';
+import { Link } from '../../lib/router';
 
 export default function Hero() {
   const { scrollY } = useScroll();
   const y = useTransform(scrollY, [0, 1000], [0, 400]);
 
   return (
-    <section aria-label="강남 달토 메인 안내" className="relative min-h-screen w-full overflow-hidden flex items-center justify-center pt-20 pb-24">
+    <section aria-label="강남 달토 메인 안내" className="relative min-h-screen w-full overflow-hidden flex items-center justify-center pt-24 pb-24">
       {/* Parallax Background */}
-      <motion.div
-        style={{ y }}
-        className="absolute inset-0 z-0"
-      >
+      <motion.div style={{ y }} className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-black/50 z-10" />
         <div className="absolute inset-0 bg-gradient-to-t from-brand-black via-transparent to-brand-black/40 z-10" />
         <img
-          src="/images/dalto1.jpg"
+          src="/images/dalto1.webp"
           alt="강남 달토 하이퍼블릭 역삼동 삼정호텔 프리미엄 라운지"
           fetchPriority="high"
           decoding="async"
@@ -45,18 +43,18 @@ export default function Hero() {
 
           {/* 핵심 정보 요약 바 (영업시간 / 가격 / 위치) */}
           <div className="max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-3 mb-10 text-sm">
-            <div className="glass-card rounded-xl px-4 py-3 flex items-center justify-center gap-2 text-gray-200">
+            <Link to="/location" className="glass-card rounded-xl px-4 py-3 flex items-center justify-center gap-2 text-gray-200 hover:border-accent-cyan/50 transition-colors">
               <Clock className="w-4 h-4 text-accent-cyan flex-shrink-0" />
               <span>연중무휴 18:00 ~ 15:00</span>
-            </div>
-            <div className="glass-card rounded-xl px-4 py-3 flex items-center justify-center gap-2 text-gray-200">
+            </Link>
+            <Link to="/price" className="glass-card rounded-xl px-4 py-3 flex items-center justify-center gap-2 text-gray-200 hover:border-accent-gold/50 transition-colors">
               <ShieldCheck className="w-4 h-4 text-accent-gold flex-shrink-0" />
               <span>기본 주대 16만 · 정찰제</span>
-            </div>
-            <div className="glass-card rounded-xl px-4 py-3 flex items-center justify-center gap-2 text-gray-200">
+            </Link>
+            <Link to="/location" className="glass-card rounded-xl px-4 py-3 flex items-center justify-center gap-2 text-gray-200 hover:border-accent-purple/50 transition-colors">
               <MapPin className="w-4 h-4 text-accent-purple flex-shrink-0" />
               <span>역삼동 604-11 삼정호텔</span>
-            </div>
+            </Link>
           </div>
 
           <div className="flex flex-col md:flex-row gap-4 justify-center items-center">
@@ -67,12 +65,13 @@ export default function Hero() {
               <span className="relative z-10">예약 · 실시간 문의</span>
               <div className="absolute inset-0 bg-accent-cyan transform scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-500 ease-out" />
             </a>
-            <a
-              href="#pricing"
-              className="px-10 py-4 border border-white/30 text-white font-medium hover:bg-white/10 transition-colors backdrop-blur-sm"
+            <Link
+              to="/price"
+              className="px-8 py-4 border border-white/30 text-white font-medium hover:bg-white/10 transition-colors backdrop-blur-sm inline-flex items-center gap-2"
             >
-              주대 · 영업시간 보기
-            </a>
+              <span>주대 계산기 · 상세 가격</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
       </div>

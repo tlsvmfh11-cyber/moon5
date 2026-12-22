@@ -11,27 +11,89 @@
     <image:image>
       <image:loc>https://daltocompany.com/images/dalto1.jpg</image:loc>
       <image:title>강남 달토 하이퍼블릭 메인 라운지</image:title>
-      <image:caption>서울 강남구 역삼동 삼정호텔 강남 달토(달리는토끼·런닝레빗) 하이퍼블릭 프리미엄 공간</image:caption>
+      <image:caption>서울 강남구 봉은사로 150(역삼동 604-11) 삼정호텔 강남 달토(달리는토끼·런닝레빗·러닝래빗·달토가라오케)</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://daltocompany.com/images/dalto2.jpg</image:loc>
       <image:title>강남 달토 하이퍼블릭 소개 및 초이스 구조</image:title>
       <image:caption>하루 평균 150~200명 출근율의 강남 달토 하이퍼블릭 시스템 안내</image:caption>
     </image:image>
-    <image:image>
-      <image:loc>https://daltocompany.com/images/dalto3.jpg</image:loc>
-      <image:title>강남 달토 프라이빗 룸 분위기</image:title>
-      <image:caption>1인 방문부터 단체 비즈니스 모임까지 가능한 강남 달토 대형 룸 시설</image:caption>
-    </image:image>
+  </url>
+  <url>
+    <loc>https://daltocompany.com/price</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
     <image:image>
       <image:loc>https://daltocompany.com/images/dalto4.jpg</image:loc>
-      <image:title>강남 달토 정찰제 주대 및 가격 안내</image:title>
-      <image:caption>기본 주대 160,000원, R/T 50,000원, T/C 120,000원 투명 정찰제 요금표</image:caption>
+      <image:title>강남 달토 정찰제 주대 및 가격 계산기</image:title>
+      <image:caption>기본 주대 160,000원, R/T 50,000원, T/C 120,000원 1인~4인 및 단체 예상 총액 안내</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://daltocompany.com/system</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://daltocompany.com/images/room.jpg</image:loc>
+      <image:title>강남 달토 프라이빗 룸 및 요일별 출근율</image:title>
+      <image:caption>소형·중형·대형 VIP 룸 시설 및 요일별 150~200명 출근율 가이드</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://daltocompany.com/images/dalto5.jpg</image:loc>
-      <image:title>강남 달토 실제 방문 후기 및 예약 안내</image:title>
-      <image:caption>연중무휴 18:00~15:00 영업시간 및 강남권 픽업·발렛 서비스 안내</image:caption>
+      <image:loc>https://daltocompany.com/images/system.jpg</image:loc>
+      <image:title>강남 달토 초이스 시스템 및 업종 비교</image:title>
+      <image:caption>하이퍼블릭 초이스 노하우 및 텐프로·쩜오·가라오케 비교 안내</image:caption>
     </image:image>
+  </url>
+  <url>
+    <loc>https://daltocompany.com/solo</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://daltocompany.com/images/dalto3.jpg</image:loc>
+      <image:title>강남 달토 혼자(1인) 방문 전용 룸 및 가이드</image:title>
+      <image:caption>1인 총액 330,000원 정찰제 및 1:1 전담 케어 혼자 방문 가이드</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://daltocompany.com/group</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://daltocompany.com/images/room.jpg</image:loc>
+      <image:title>강남 달토 연말 모임·단체 회식·비즈니스 접대 대형 VIP 룸</image:title>
+      <image:caption>4인~15인 단체 룸 예약, 인원별 정찰 견적, 법인카드 및 영수증 정산 안내</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://daltocompany.com/reviews</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://daltocompany.com/images/dalto5.jpg</image:loc>
+      <image:title>강남 달토 실제 방문 후기 및 이용 사례</image:title>
+      <image:caption>1인 혼자 방문, 거래처 접대, 연말 단체 모임, 2부 심야 실제 고객 후기 모음</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://daltocompany.com/location</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://daltocompany.com/images/dalto5.jpg</image:loc>
+      <image:title>강남 달토 봉은사로 150 삼정호텔 오시는 길 및 영업시간</image:title>
+      <image:caption>서울 강남구 봉은사로 150(역삼동 604-11) 삼정호텔, 언주역 8번 출구 도보 3분, 18:00~15:00 연중무휴</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://daltocompany.com/faq</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

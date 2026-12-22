@@ -40,7 +40,7 @@ export default function Reviews() {
       {/* Background with Blur */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/images/dalto5.jpg"
+          src="/images/dalto5.webp"
           alt="강남 달토 실제 이용 후기 배경"
           loading="lazy"
           decoding="async"
